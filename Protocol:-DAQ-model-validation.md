@@ -1,5 +1,5 @@
 # DAQ model validation
-This protocol integrates [DAQ model validation](https://github.com/kiharalab/DAQ), acting as an interface between the user and DAQ.
+This protocol integrates [DAQ](https://github.com/kiharalab/DAQ), acting as an interface between the user and DAQ.
 This protocol allows both CPU and GPU usage modes, according to the user's preference.
 
 ***
