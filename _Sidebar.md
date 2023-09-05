@@ -1,5 +1,6 @@
 * ## [Home Page](https://github.com/scipion-em/scipion-em-kiharalab/wiki)
 * ## [Installation](https://github.com/scipion-em/scipion-em-kiharalab/wiki/Installation)
+* ## [Changelog](https://github.com/scipion-em/scipion-em-kiharalab/wiki/Changelog)
 * ## [Protocol list](https://github.com/scipion-em/scipion-em-kiharalab/wiki/Protocol-list)
     * ### [DAQ model validation](https://github.com/scipion-em/scipion-em-kiharalab/wiki/Protocol:-DAQ-model-validation)
     * ### [Emap2sec](https://github.com/scipion-em/scipion-em-kiharalab/wiki/Protocol:-Emap2sec)
