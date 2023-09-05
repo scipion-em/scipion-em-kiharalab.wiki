@@ -1,7 +1,7 @@
 # Requirements
 You will need to use [scipion3](https://scipion-em.github.io/docs/docs/scipion-modes/how-to-install.html) to install and run these protocols.
 
-External softwares [DAQ](https://github.com/kiharalab/DAQ), [Emap2sec](https://github.com/kiharalab/Emap2sec), [Emap2sec+](https://github.com/kiharalab/Emap2secPlus), and [MainMastSeg](https://github.com/kiharalab/MAINMASTseg) are installed automatically by scipion.
+External softwares [DAQ](https://github.com/kiharalab/DAQ), [Emap2sec](https://github.com/kiharalab/Emap2sec), [Emap2sec+](https://github.com/kiharalab/Emap2secPlus), and [MainMastSeg](https://github.com/kiharalab/MAINMASTseg) are installed automatically by Scipion.
 
 ***
 
