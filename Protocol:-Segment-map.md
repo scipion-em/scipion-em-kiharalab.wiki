@@ -20,3 +20,10 @@ This plugin deppends on plugin [scipion-em-phenix](https://github.com/scipion-em
 This protocol has the following conditions to be able to run:
 * Plugin `scipion-em-phenix` must be properly installed.
 * Map symmetry must be `CX`, where `X` is an integer greater than `1`.
+
+***
+
+## Tests
+This protocol has an integrated test that can be run using the following command:
+
+`scipion3 tests kiharalab.tests.test_mainmast.TestMainMastSeg`
