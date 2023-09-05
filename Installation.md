@@ -24,7 +24,7 @@ External softwares [DAQ](https://github.com/kiharalab/DAQ), [Emap2sec](https://g
 
         `scipion3 installp -p /path/to/scipion-em-kiharalab --devel`
 
-        Remember to substitute `/path/to/scipion-em-kiharalab` with the path to your scipion-em-kiharalab directory.
+        Remember to substitute `/path/to/scipion-em-kiharalab` with the path to your `scipion-em-kiharalab` directory.
 
 ***
 
