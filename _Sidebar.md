@@ -1,5 +1,8 @@
 * ## [Home Page](https://github.com/scipion-em/scipion-em-kiharalab/wiki)
 * ## [Installation](https://github.com/scipion-em/scipion-em-kiharalab/wiki/Installation)
+    * ### [Requirements](https://github.com/scipion-em/scipion-em-kiharalab/wiki/Installation#requirements)
+    * ### [Installation steps](https://github.com/scipion-em/scipion-em-kiharalab/wiki/Installation#installation-steps)
+    * ### [Packages & enviroments](https://github.com/scipion-em/scipion-em-kiharalab/wiki/Installation#packages--enviroments)
 * ## [Protocol list](https://github.com/scipion-em/scipion-em-kiharalab/wiki/Protocol-list)
     * ### [DAQ model validation](https://github.com/scipion-em/scipion-em-kiharalab/wiki/Protocol:-DAQ-model-validation)
     * ### [Emap2sec](https://github.com/scipion-em/scipion-em-kiharalab/wiki/Protocol:-Emap2sec)
