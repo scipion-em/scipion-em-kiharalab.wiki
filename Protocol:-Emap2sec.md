@@ -52,3 +52,10 @@ This protocol integrates both [Emap2sec](https://github.com/kiharalab/Emap2sec) 
 ## Validation
 This protocol has the following conditions to be able to run:
 * If Execution type is `Emap2sec+` a Nvidia GPU needs to be detected via `nvidia-smi` command.
+
+***
+
+## Tests
+This protocol has an integrated test that can be run using the following command:
+
+`scipion3 tests kiharalab.tests.test_emap2sec.TestEmap2sec`
