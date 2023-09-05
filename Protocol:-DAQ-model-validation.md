@@ -20,3 +20,10 @@ This protocol allows both CPU and GPU usage modes, according to the user's prefe
 * **Voxel size**: (_Advanced_, Default = `11`) Input voxel size.
 * **Batch size**: (_Advanced_, Default = `256`) Batch size for inference.
 * **Cardinality**: (_Advanced_, Default = `32`) ResNeXt cardinality.
+
+***
+
+## Tests
+This protocol has an integrated test that can be run using the following command:
+
+`scipion3 tests kiharalab.tests.test_daq.TestDAQ`
