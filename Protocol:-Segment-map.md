@@ -16,7 +16,7 @@ This plugin deppends on plugin [scipion-em-phenix](https://github.com/scipion-em
 
 ***
 
-## Validation
+## Execution requirements
 This protocol has the following conditions to be able to run:
 * Plugin `scipion-em-phenix` must be properly installed.
 * Map symmetry must be `CX`, where `X` is an integer greater than `1`.
