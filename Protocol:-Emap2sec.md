@@ -51,7 +51,7 @@ This protocol integrates both [Emap2sec](https://github.com/kiharalab/Emap2sec) 
 
 ## Execution requirements
 This protocol has the following conditions to be able to run:
-* If Execution type is `Emap2sec+` a Nvidia GPU needs to be detected via `nvidia-smi` command.
+* If Execution type is `Emap2sec+`, a Nvidia GPU needs to be detected via `nvidia-smi` command.
 
 ***
 
