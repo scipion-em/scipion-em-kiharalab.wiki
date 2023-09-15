@@ -5,3 +5,4 @@
     * ### [DAQ model validation](https://github.com/scipion-em/scipion-em-kiharalab/wiki/Protocol:-DAQ-model-validation)
     * ### [Emap2sec](https://github.com/scipion-em/scipion-em-kiharalab/wiki/Protocol:-Emap2sec)
     * ### [Segment map](https://github.com/scipion-em/scipion-em-kiharalab/wiki/Protocol:-Segment-map)
+    * ### [TEst](https://github.com/scipion-em/scipion-em-kiharalab/wiki/Protocol:-Segment-map)
