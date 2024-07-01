@@ -1,7 +1,4 @@
-# v1.0.5 (To be Released): Action test run
-* Added test execution on-action (skipping Emap2sec for lack of GPU access, and MainMast for unability to install scipion-em-phenix)
-
-# v1.0.4: Fixed auto release action (I hope this time)
+# v1.0.4: Fixed auto release action (Now for real)
 * Added python module name variable to obtain version
 * Release name now won't duplicate letter "v" at the beginning
 
