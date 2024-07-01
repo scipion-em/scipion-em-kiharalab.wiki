@@ -1,5 +1,8 @@
-# v1.0.3 (To be Released): Action test run
+# v1.0.4 (To be Released): Action test run
 * Added test execution on-action (skipping Emap2sec for lack of GPU access, and MainMast for unability to install scipion-em-phenix)
+
+# v1.0.3: Fixed auto release action
+* Fixed incorrect param in external action
 
 # v1.0.2: Bug fixes & action improvement
 * Fixed Emap2sec test's params so that it matches updated protocol params
