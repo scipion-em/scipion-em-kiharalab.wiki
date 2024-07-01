@@ -1,4 +1,4 @@
-# v1.0.3: Action test run
+# v1.0.3 (To be Released): Action test run
 * Added test execution on-action (skipping Emap2sec for lack of GPU access, and MainMast for unability to install scipion-em-phenix)
 
 # v1.0.2: Bug fixes & action improvement
