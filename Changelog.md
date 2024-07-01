@@ -1,6 +1,8 @@
-# v1.0.2: Bug fixes & action improvements
-* Fixed Emap2sec test's params so that it matches updated protocol params
+# v1.0.3: Action test run
 * Added test execution on-action (skipping Emap2sec for lack of GPU access, and MainMast for unability to install scipion-em-phenix)
+
+# v1.0.2: Bug fixes & action improvement
+* Fixed Emap2sec test's params so that it matches updated protocol params
 * Freed up space in worker to avoid disk getting full while running action
 
 # v1.0.1: Minor patches
