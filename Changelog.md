@@ -1,3 +1,7 @@
+# v1.0.5: Listed in Scipion plugin manager
+* Added minimum version to scipion-app (required by Scipion's plugin manager)
+* Better handled tag & release names
+
 # v1.0.4: Fixed auto release action (Now for real)
 * Added python module name variable to obtain version
 * Release name now won't duplicate letter "v" at the beginning
