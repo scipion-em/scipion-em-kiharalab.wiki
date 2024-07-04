@@ -1,23 +1,4 @@
-# v1.0.8: Again, more fix attempts
-* Refined release action
-* Refined build action, now both use miniconda from external action
-* Imported Scipion inside functions now
-
-# v1.0.7: More fix attempts
-* More attempts to make the plugin installable via Scipion plugin manager
-
-# v1.0.6: Fixing attempts
-* Improvements to release action
-
-# v1.0.5: Listed in Scipion plugin manager
-* Added minimum version to scipion-app (required by Scipion's plugin manager)
-* Better handled tag & release names
-
-# v1.0.4: Fixed auto release action (Now for real)
-* Added python module name variable to obtain version
-* Release name now won't duplicate letter "v" at the beginning
-
-# v1.0.3: Fixed auto release action
+# v1.0.3-1.0.14: Fixed auto release action
 * Fixed incorrect param in external action
 
 # v1.0.2: Bug fixes & action improvement
