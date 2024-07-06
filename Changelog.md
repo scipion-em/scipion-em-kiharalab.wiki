@@ -1,3 +1,8 @@
+# v1.1.0: Added new protocols
+* New protocol: DMM
+* New protocol: CryoREAD
+* Changed all string conversions to f-strings (Python's "new" standard)
+
 # v1.0.3-1.0.14: Fixed auto release action
 * Fixed incorrect param in external action
 
